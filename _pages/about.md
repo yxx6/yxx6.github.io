@@ -19,24 +19,24 @@ Anyone interested in research discussions or collaboration is welcome to reach o
 
 ## Research Interests
 
-Generative Recommendation (GR)<br>
-Semantic ID (SID)
+Generative Recommendation<br>
+Semantic ID
 
 ## Education
 
 **PhD Student in Mathematics**<br>
-Hong Kong University of Science and Technology (HKUST)
+Hong Kong University of Science and Technology
 
 **Bachelor's Degree in Statistics**<br>
-School of the Gifted Young, University of Science and Technology of China (USTC)
+School of the Gifted Young, University of Science and Technology of China
 
 ## Experience
 
-**Research Collaboration · Trip.com Group (Ctrip)**<br>
+**Research Collaboration · Trip.com Group**<br>
 Retrieval for Hotel Search<br>
 October 2026 – Present
 
-**Intern · Trip.com Group (Ctrip)**<br>
+**Intern · Trip.com Group**<br>
 Hotel Recommendation Ranking<br>
 March 2026 – June 2026
 
