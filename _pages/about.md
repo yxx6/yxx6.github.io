@@ -11,7 +11,7 @@ redirect_from:
 
 <div class="homepage-content" markdown="1">
 
-I am Yixuan Xu (徐毅轩), a first-year PhD student in the Department of Mathematics at the Hong Kong University of Science and Technology (HKUST), advised by [Prof. Can Yang](https://www.math.hkust.edu.hk/people/faculty/profile/macyang/).
+I am Yixuan Xu (徐毅轩), a first-year PhD student in the Department of Mathematics at the Hong Kong University of Science and Technology (HKUST), advised by [Prof. Can Yang](https://www.math.hkust.edu.hk/people/faculty/profile/macyang/). I received my bachelor's degree in Statistics from the School of the Gifted Young, University of Science and Technology of China (USTC).
 
 I maintain an ongoing research collaboration with the hotel recommendation algorithms team at Trip.com Group (Ctrip), focusing on retrieval for hotel search.
 
